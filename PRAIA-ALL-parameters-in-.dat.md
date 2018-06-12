@@ -3,7 +3,7 @@
 
 | Display name      | name        | type    |  default value  |  Description                  |
 |-------------------|-------------|---------|-----------------|------------------------------------------------------------------------------------| 
-| 2MASS             | path_2mass            | string  |                           | root directory under which the 2MASS catalogue sub-directories lay 
+| 2MASS             | path_2mass            | string  | | root directory under which the 2MASS catalogue sub-directories lay 
 | UCAC4             | path_ucac4            | string  |                           | root directory under which the UCAC4 catalogue sub-directories lay 
 | UCAC5             | path_ucac5            | string  |                           | root directory under which the UCAC5 catalogue directory lays 
 | GAIA              | path_gaia             | string  |                           | root directory under which the complete GAIA catalogue (GAIA_1) sub-directories lay 
