@@ -1,5 +1,5 @@
 
-# PRAIA All parameters in .dat
+# PRAIA All parameters in config.dat
 
 | Display name      | name        | type    |  default value  |  Description                  |
 |-------------------|-------------|---------|-----------------|------------------------------------------------------------------------------------| 
