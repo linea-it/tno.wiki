@@ -1,1 +1,3 @@
-# Astrometry (PRAIA)
+
+- Configuration File
+- Target File ( Input for NIMA )
